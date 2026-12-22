@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form>
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone" pattern="[0-9]{10}" required><br><br>
+
+    <label>Date of Birth:</label><br>
+    <input type="date" name="dob" required><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other<br><br>
+
+    <label>Course:</label><br>
+    <select name="course">
+      <option value="">--Select Course--</option>
+      <option>B.Tech CSE</option>
+      <option>BCA</option>
+      <option>MCA</option>
+      <option>BBA</option>
+    </select><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Registered Students</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+      <th>Name</th>
+      <th>Roll Number</th>
+      <th>Course</th>
+    </tr>
+    <tr>
+      <td>Rahul Sharma</td>
+      <td>101</td>
+      <td>B.Tech CSE</td>
+    </tr>
+    <tr>
+      <td>Priya Verma</td>
+      <td>102</td>
+      <td>BCA</td>
+    </tr>
+    <tr>
+      <td>Amit Patel</td>
+      <td>103</td>
+      <td>MCA</td>
+    </tr>
+  </table>
+</body>
+</html>
